@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hey there! 👋 I'm Rehan
 
-<!--
-**rehanshaikh-07/rehanshaikh-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer
 
-Here are some ideas to get you started:
+🌱 Currently learning Python, JavaScript, HTML and CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Learning by building real-world projects.
+
+🎯 Interested in Web Development and Software Engineering.
+
+## 🛠️ Technologies & Tools
+
+- Python
+- JavaScript
+- HTML5
+- CSS3
+- Git & GitHub
+- VS Code
+
+## 🚀 Projects
+
+### Personal Expense Tracker
+🔨 Currently building...
+
+A simple web application to manage daily expenses using HTML, CSS and JavaScript.
+
+## 📚 Currently Learning
+
+- JavaScript DOM Manipulation
+- APIs
+- React Fundamentals
+- Problem Solving
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/rehanshaikh-07
+- LinkedIn: https://www.linkedin.com/in/rehan-shaikh-172a08431/## Hi there 👋
+
+
