@@ -1,39 +1,31 @@
 # Hey there! 👋 I'm Rehan
 
-💻 Aspiring Software Developer
+💻 Aspiring software developer  
+🌱 Learning Python, JavaScript, HTML, and CSS  
+🚀 Learning by building projects  
+🎯 Interested in web development and software engineering  
 
-🌱 Currently learning Python, JavaScript, HTML and CSS.
-
-🚀 Learning by building real-world projects.
-
-🎯 Interested in Web Development and Software Engineering.
-
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies and tools
 
 - Python
 - JavaScript
-- HTML5
-- CSS3
-- Git & GitHub
+- HTML5 and CSS3
+- Git and GitHub
 - VS Code
 
 ## 🚀 Projects
 
-### Personal Expense Tracker
-🔨 Currently building...
+- **Personal Expense Tracker** — A simple app for tracking daily expenses, built with HTML, CSS, and JavaScript.
+- **GitHub Profile Explorer** — Search GitHub users and explore their profiles and public repositories.
 
-A simple web application to manage daily expenses using HTML, CSS and JavaScript.
+## 📚 Currently learning
 
-## 📚 Currently Learning
+- JavaScript DOM manipulation
+- Working with APIs
+- React fundamentals
+- Problem solving
 
-- JavaScript DOM Manipulation
-- APIs
-- React Fundamentals
-- Problem Solving
+## 🤝 Connect with me
 
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/rehanshaikh-07
-- LinkedIn: https://www.linkedin.com/in/rehan-shaikh-172a08431/## Hi there 👋
-
-
+- [GitHub](https://github.com/rehanshaikh-07)
+- [LinkedIn](https://www.linkedin.com/in/rehan-shaikh-172a08431/)
